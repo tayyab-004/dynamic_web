@@ -21,6 +21,6 @@
     "uglify-js": "^3.19.3"
   },
   "devDependencies": {
-    "nodemon": "^3.0.1"
+    "nodemon": "^3.1.14"
   }
 }
